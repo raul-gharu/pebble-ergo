@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#121e30" />
+    <title>Pebble the Penguin</title>
+    <link rel="icon" type="image/png" href="./assets/ui/heart.png" />
+    <style>
+      :root { color-scheme: dark; }
+      html, body { margin: 0; padding: 0; background: #0b1424; min-height: 100%; }
+      body { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; color: #f3fafc; }
+      #game-shell { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; overflow: hidden; }
+      #game-canvas { image-rendering: pixelated; image-rendering: crisp-edges; touch-action: none; }
+      #ui-root { position: absolute; inset: 0; pointer-events: none; }
+      #ui-root > * { pointer-events: auto; }
+      .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+      :focus-visible { outline: 3px solid #73d9d7; outline-offset: 2px; }
+      @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
+    </style>
+  </head>
+  <body>
+    <main id="game-shell" aria-label="Pebble the Penguin game">
+      <div id="game-canvas" role="img" aria-label="Pebble the Penguin gameplay"></div>
+      <div id="ui-root"></div>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

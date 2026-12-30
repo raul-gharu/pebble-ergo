@@ -1,0 +1,37 @@
+{
+ "generated": "deterministic",
+ "sampleRate": 22050,
+ "tracks": {
+  "title": {
+   "title": "title",
+   "bpm": 0,
+   "loop": true
+  },
+  "frostfall": {
+   "title": "frostfall",
+   "bpm": 0,
+   "loop": true
+  },
+  "boss": {
+   "title": "boss",
+   "bpm": 0,
+   "loop": true
+  },
+  "intro": {
+   "title": "intro",
+   "bpm": 0,
+   "loop": true
+  },
+  "victory": {
+   "title": "victory",
+   "bpm": 0,
+   "loop": true
+  },
+  "gameover": {
+   "title": "gameover",
+   "bpm": 0,
+   "loop": true
+  }
+ },
+ "note": "Score patterns are defined in scripts/generate-audio.py; see that file for editable motifs and harmony."
+}
